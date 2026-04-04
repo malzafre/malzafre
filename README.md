@@ -1,35 +1,69 @@
 <div align="center">
-  <img src="assets/banner.png" alt="Banner" width="100%" />
+  <img src="https://github.com/user-attachments/assets/0f2de2a3-d0d4-43ee-83aa-3dbb5b7b58f7" alt="Cozy Stardew Banner" width="100%" style="border-radius: 1000px;">
 </div>
 
-## About
+<br>
+<div align="center">
+  <br>
+  <i>"You sure make a lot of money on your farm, huh? I guess I should get a job soon..."</i>
+  <br>
+  — <b>Sebastian</b>
+</div>
 
-I'm a 4th-year IT student still figuring things out, learning in public, and leaning on AI-assisted coding to build faster and smarter.
 
-<br/>
+## ✦ About Me
+I'm **Malzafre**, a software engineer passionate about leveraging artificial intelligence to solve real-world problems. My focus is on building intelligent, scalable solutions that deliver results quickly without compromising quality.
 
-## Connect
+With expertise spanning full-stack development and AI technologies, I bridge the gap between cutting-edge innovation and practical application. Every project is an opportunity to push boundaries and create meaningful impact.
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/hansgabrielcandor/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://www.facebook.com/Arsulaaa/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook"/></a>
-  <a href="https://discord.com/users/malzafre"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord"/></a>
-  <a href="https://malzadev.vercel.app/"><img src="https://img.shields.io/badge/Website-000000?style=flat-square&logo=google-chrome&logoColor=white" alt="Website"/></a>
-</p>
+<br>
 
-<br/>
+### 📜 Current Quests
+---
+- 🌾 **Cultivating Banwa Ventures** — Co-founding a digital tourism platform to revolutionize Naga City *(IDea2Startup Winner)*.
+- ☁️ **Leveling Up** — Grinding EXP for the AWS Cloud Practitioner certification.
 
-## Tech Stack
+<br>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js"/>
-</p>
+### 🎒 Inventory
+---
+<br>
+<div>
+  <img src="https://skillicons.dev/icons?i=vite,react,ts,js,nodejs,express,supabase,aws,vercel,git&theme=dark" />
+</div>
+<br>
 
-<br/>
+---
 
-<p align="center">
-  <i>A wise man once said, "AI will not replace humans, but those who use AI will replace those who don't".</i>
-</p>
+### 📬 Let's Connect
+<div>
+  <a href="[https://linkedin.com/in/yourlink](https://www.linkedin.com/in/hansgabrielcandor/)"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" /></a>
+  <a href="mailto:hansgabriel.candor@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" /></a>
+</div>
+<br>
+
+<div align="center">
+  <p><i>When I'm disconnected from localhost, I'm usually running my farm in <b>Stardew Valley</b>, or dwelling underground in <b>Core Keeper</b>.</i></p>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
